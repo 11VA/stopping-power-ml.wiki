@@ -1,4 +1,3 @@
-This wiki serves as a repo for different tools to develop the machine learning model for predicting electronic stopping power. 
 # Paper to read 
 1. Data obtained from the real-time time-dependent density functional theory https://link.aps.org/doi/10.1103/PhysRevB.91.014306
 2. Machine learning model to predict the stopping power: http://arxiv.org/abs/2311.00787, along with https://github.com/globus-labs/stopping-power-ml
