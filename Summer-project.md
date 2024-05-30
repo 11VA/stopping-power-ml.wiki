@@ -1,6 +1,7 @@
-# Paper to read 
+# Preparation 
 1. Data obtained from the real-time time-dependent density functional theory https://link.aps.org/doi/10.1103/PhysRevB.91.014306
 2. Machine learning model to predict the stopping power: http://arxiv.org/abs/2311.00787, along with https://github.com/globus-labs/stopping-power-ml
+3. Try to `git clone` the repository and play with the code. 
 
 # Problems to explore
 1. So far: only proton in Aluminum. How about proton in other materials, such as Si, and MgO? 
