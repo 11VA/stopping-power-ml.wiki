@@ -1,1 +1,2 @@
-Welcome to the stopping-power-ml wiki!
+1. [A broad overview of the project](https://github.com/11VA/stopping-power-ml/wiki/Summer-project)
+2. [A guidance of using campus cluster](https://github.com/11VA/stopping-power-ml/wiki/Setting-up-the-campus-cluster)
