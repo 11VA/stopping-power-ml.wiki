@@ -1,0 +1,39 @@
+The [Illinois campus cluster](https://docs.ncsa.illinois.edu/systems/icc/en/latest/getting_started.html) should be the main platform for you to write and run the programs.   
+
+# Connect to the campus cluster
+Detailed guidance on connecting to the campus cluster can be found [here](https://docs.ncsa.illinois.edu/systems/icc/en/latest/getting_started.html) 
+
+# Frequenctly used tools
+1. Text editing. `vim` is the text editor on most supercomputers. You may type `module load vim/8.1` to use a newer version of vim. Other text editors like `nano` are also available. 
+2. Command line. `Bash` is the default command line language on the campus cluster.  
+3. Job controlling. `Slurm` is the system that distributes the computing resources.   
+4. Data transfer. `globus` provides a fast and reliable data transfer service. You would likely need it to download the TDDFT data from the materials data facilities.  
+
+# Setting up the Python environment 
+Once connected to the campus cluster, you may consider typing `module load python/3.9.16` to use the newest Python version in the cluster. 
+
+This program uses a combination of Python modules that might need a separate virtual environment. You can use `virtualenv` to create an isolated Python environment.
+ 1. Install by typing `pip install virtualenv --user`.
+ 2. Create a new virtual environment by `virtualenv venv`. Replace `venv` with any descriptive name you want for your virtual environment.
+ 3. Activate your virtual environment `source venv/bin/activate`. Again place `venv` by your virtual environment.
+That's it. You may then install the Python modules in this isolated environment. Once done working with this virtual environment, you can type `deactivate` to exit. 
+Alternatively, you may use `conda` if you are more familiar with it. 
+
+# Installing the Python modules
+Once activate your virtual environment, you may then install the Python modules needed for this project. You can create a file that contains all the necessary modules, for example, `requirement.txt`:
+```
+pymatgen
+pandas
+scikit-learn
+tensorflow
+keras
+spglib
+ase
+mdf_forge
+matminer
+parsl
+cvxopt
+jupyterlab
+h5py
+```
+and then install them through `pip install -r requirements.txt`. 
