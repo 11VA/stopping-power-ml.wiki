@@ -35,6 +35,7 @@ parsl
 cvxopt
 jupyterlab
 h5py
+tqdm
 ```
 and then install them through `pip install -r requirements.txt`. 
 
