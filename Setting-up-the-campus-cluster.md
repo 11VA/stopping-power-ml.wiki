@@ -40,7 +40,7 @@ tqdm
 and then install them through `pip install -r requirements.txt`. 
 
 # Running jupyter on the campus cluster
-I have no idea how to remotely connect to a jupyter notebook in windows, but this should work for mac/linux.
+This should work for mac/linux.On windows, you need to do the tunneling in a similar way in your `ssh` client, but I have never done that. 
 To make sure the jupyter can recognize your virtual environment, you need to type `python -m ipykernel install --user --name=venv`. Again, replace `venv` with the name of your actual virtual environment. 
 1. Type `jupyter lab --no-browser --port=8888`. Replace `8888` with other port numbers if it is in use. You will get a link at the end `http://localhost:8888/?token=*******`.
 2. Now open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888`. Remember to use a consistent port number. 
