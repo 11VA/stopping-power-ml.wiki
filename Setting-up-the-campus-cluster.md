@@ -16,7 +16,7 @@ This program uses a combination of Python modules that might need a separate vir
  1. Install by typing `pip install virtualenv --user`.
  1. Type `export PATH=$PATH:"/home/YOUR_NETID/.local/bin"`. You may consider include this command in your `~/.bashrc`.
  2. Create a new virtual environment by `virtualenv venv`. Replace `venv` with any descriptive name you want for your virtual environment.
- 3. Activate your virtual environment `source venv/bin/activate`. Again place `venv` by your virtual environment.
+ 3. Activate your virtual environment `source venv/bin/activate`. Again replace `venv` by your virtual environment.
 That's it. You may then install the Python modules in this isolated environment. Once done working with this virtual environment, you can type `deactivate` to exit. 
 Alternatively, you may use `conda` if you are more familiar with it. 
 
