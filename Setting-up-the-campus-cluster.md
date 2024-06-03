@@ -3,7 +3,7 @@ The [Illinois campus cluster](https://docs.ncsa.illinois.edu/systems/icc/en/late
 # Connect to the campus cluster
 Detailed guidance on connecting to the campus cluster can be found [here](https://docs.ncsa.illinois.edu/systems/icc/en/latest/getting_started.html) 
 
-# Frequenctly used tools
+# Frequently used tools
 1. Text editing. `vim` is the text editor on most supercomputers. You may type `module load vim/8.1` to use a newer version of vim. Other text editors like `nano` are also available. 
 2. Command line. `Bash` is the default command line language on the campus cluster.  
 3. Job controlling. `Slurm` is the system that distributes the computing resources.   
