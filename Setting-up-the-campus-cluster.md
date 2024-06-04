@@ -10,6 +10,15 @@ Try to familiarize yourself with these tools.
 3. Job controlling. `Slurm` is the system that distributes the computing resources.   
 4. Data transfer. `globus` provides a fast and reliable data transfer service. You would likely need it to download the TDDFT data from the materials data facilities.  The guidance of using `globus` on campus cluster can be found [here](https://docs.ncsa.illinois.edu/en/latest/common/transfer.html#globus). The Campus Cluster endpoint collection name is “Illinois Research Storage”. The TDDFT data can be downloaded from [2015 data](https://acdc.alcf.anl.gov/mdf/detail/schleife_accurate_atomistic_stopping_v1.1/) and [2018 data](https://acdc.alcf.anl.gov/mdf/detail/schleife2018_v1.1/).
 
+# Setting the programming environment
+Some of the commands that you used above might be needed every time you log in, hence it might be useful to export them in the `~/.bashrc`. 
+In your `~/.bashrc`, consider appending the following at the end: 
+```export PATH=$PATH:"$HOME/.local/bin"
+module load vim/8.1
+module load python/3.9.16
+time find ./scratch/ -type f -exec touch {} + & # prevent the campus cluster from removing your files in the scratch folders by touching them
+```
+
 # Setting up the Python environment 
 Once connected to the campus cluster, you may consider typing `module load python/3.9.16` to use the newest Python version in the cluster. 
 
@@ -53,12 +62,3 @@ Some of the jupyter notebook might be computationally intensive. In this case, y
 1. Submit an interactive job by `srun -p secondary-eth -t 4:00:00 -n 4 -c 1 --mem=16GB --pty /bin/bash`
 2. `jupyter lab --no-browser --port=8888`, and get the link `http://localhost:8888/?token=*******`.
 3. Open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888 ssh ccc0043 -L 8888:localhost:8888`. Replace `ccc0043` with the actual name of the compute node you get. On Window, `ssh -CY -L 8888:localhost:8888 YOUR_NETID@cc-login.campuscluster.illinois.edu ssh -L 8888:localhost:8888 ccc0043`. Don't worry if you cannot actually `ssh` to the compute node. The link `http://localhost:8888/?token=*******` should be working now. 
-
-# Setting the programming environment
-Some of the commands that you used above might be needed every time you log in, hence it might be useful to export them in the `~/.bashrc`. 
-In your `~/.bashrc`, consider appending the following at the end: 
-```export PATH=$PATH:"$HOME/.local/bin"
-module load vim/8.1
-module load python/3.9.16
-time find ./scratch/ -type f -exec touch {} + & # prevent the campus cluster from removing your files in the scratch folders by touching them
-```
