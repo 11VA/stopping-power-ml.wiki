@@ -55,9 +55,9 @@ Some of the jupyter notebook might be computationally intensive. In this case, y
 
 # Setting the programming environment
 Some of the commands that you used above might be needed every time you log in, hence it might be useful to export them in the `~/.bashrc`. 
-In your `~/.bashrc`, consider including the followings: 
+In your `~/.bashrc`, consider appending the following at the end: 
 ```export PATH=$PATH:"$HOME/.local/bin"
 module load vim/8.1
 module load python/3.9.16
-time find ./scratch/ -type f -exec touch {} + & # fool the campus cluster by touch the files in the scratch folder
+time find ./scratch/ -type f -exec touch {} + & # prevent the campus cluster from removing your files in the scratch folders by touching them
 ```
