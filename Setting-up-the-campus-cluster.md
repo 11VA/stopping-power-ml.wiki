@@ -7,7 +7,7 @@ Detailed guidance on connecting to the campus cluster can be found [here](https:
 1. Text editing. `vim` is the text editor on most supercomputers. You may type `module load vim/8.1` to use a newer version of vim. Other text editors like `nano` are also available. 
 2. Command line. `Bash` is the default command line language on the campus cluster.  
 3. Job controlling. `Slurm` is the system that distributes the computing resources.   
-4. Data transfer. `globus` provides a fast and reliable data transfer service. You would likely need it to download the TDDFT data from the materials data facilities.  
+4. Data transfer. `globus` provides a fast and reliable data transfer service. You would likely need it to download the TDDFT data from the materials data facilities.  The guidance of using `globus` on campus cluster can be found [here](https://docs.ncsa.illinois.edu/en/latest/common/transfer.html#globus). The Campus Cluster endpoint collection name is “Illinois Research Storage”. The TDDFT data can be downloaded from [2015 data](https://acdc.alcf.anl.gov/mdf/detail/schleife_accurate_atomistic_stopping_v1.1/) and [2018 data](https://acdc.alcf.anl.gov/mdf/detail/schleife2018_v1.1/).
 
 # Setting up the Python environment 
 Once connected to the campus cluster, you may consider typing `module load python/3.9.16` to use the newest Python version in the cluster. 
