@@ -45,11 +45,11 @@ You might have to use a specific version of `urllib3==1.26.6`.
 This should work for mac/linux.On windows, you need to do the tunneling in a similar way in your `ssh` client, but I have never done that. 
 To make sure the jupyter can recognize your virtual environment, you need to type `python -m ipykernel install --user --name=venv`. Again, replace `venv` with the name of your actual virtual environment. 
 1. Type `jupyter lab --no-browser --port=8888`. Replace `8888` with other port numbers if it is in use. You will get a link at the end `http://localhost:8888/?token=*******`.
-2. Now open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888`. Remember to use a consistent port number. 
+2. Now open a new terminal and type `ssh -CY -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888`. Remember to use a consistent port number. If you are using Windows, you can type `ssh -CY -L 8888:localhost:8888 YOUR_NETID@cc-login.campuscluster.illinois.edu`.
 3. Now click the link `http://localhost:8888/?token=*******` and you should be able to connect to it in your browser.  
 
 # Running jupyter on the compute nodes in the campus cluster
 Some of the jupyter notebook might be computationally intensive. In this case, you might want to create an interactive job on the compute node. 
 1. Submit an interactive job by `srun -p secondary-eth -t 4:00:00 -n 4 -c 1 --mem=16GB --pty /bin/bash`
-2. `jupyter lab --no-browser --port=8888`
-3. Open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888 ssh ccc0043 -L 8888:localhost:8888`. Replace `ccc0043` with the actual name of the compute node you get. 
+2. `jupyter lab --no-browser --port=8888`, and get the link `http://localhost:8888/?token=*******`.
+3. Open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888 ssh ccc0043 -L 8888:localhost:8888`. Replace `ccc0043` with the actual name of the compute node you get. On Window, `ssh -CY -L 8888:localhost:8888 YOUR_NETID@cc-login.campuscluster.illinois.edu ssh -L 8888:localhost:8888 ccc0043`. Don't worry if you cannot actually `ssh` to the compute node. The link `http://localhost:8888/?token=*******` should be working now. 
