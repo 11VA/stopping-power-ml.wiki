@@ -52,3 +52,12 @@ Some of the jupyter notebook might be computationally intensive. In this case, y
 1. Submit an interactive job by `srun -p secondary-eth -t 4:00:00 -n 4 -c 1 --mem=16GB --pty /bin/bash`
 2. `jupyter lab --no-browser --port=8888`, and get the link `http://localhost:8888/?token=*******`.
 3. Open a new terminal and type `ssh -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888 ssh ccc0043 -L 8888:localhost:8888`. Replace `ccc0043` with the actual name of the compute node you get. On Window, `ssh -CY -L 8888:localhost:8888 YOUR_NETID@cc-login.campuscluster.illinois.edu ssh -L 8888:localhost:8888 ccc0043`. Don't worry if you cannot actually `ssh` to the compute node. The link `http://localhost:8888/?token=*******` should be working now. 
+
+# Setting the programming environment
+Some of the commands that you used above might be needed every time you log in, hence it might be useful to export them in the `~/.bashrc`. 
+In your `~/.bashrc`, consider including the followings: 
+```export PATH=$PATH:"$HOME/.local/bin"
+module load vim/8.1
+module load python/3.9.16
+time find ./scratch/ -type f -exec touch {} + & # fool the campus cluster by touch the files in the scratch folder
+```
