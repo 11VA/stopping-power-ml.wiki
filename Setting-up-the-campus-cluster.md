@@ -56,7 +56,7 @@ To make sure the jupyter can recognize your virtual environment, you need to typ
 1. Type `jupyter lab --no-browser --port=8888`. Replace `8888` with other port numbers if it is in use. You will get a link at the end `http://localhost:8888/?token=*******`.
 2. Now open a new terminal and type `ssh -CY -t your_netid@cc-login.campuscluster.illinois.edu -L 8888:localhost:8888`. Remember to use a consistent port number. If you are using Windows, you can type `ssh -CY -L 8888:localhost:8888 YOUR_NETID@cc-login.campuscluster.illinois.edu`.
 3. Now click the link `http://localhost:8888/?token=*******` and you should be able to connect to it in your browser.  
-4. Once launching the jupyter, you should switch the kernel to the `venv`, so that jupyter can use your virtual environment. 
+4. Once launching the jupyter, you should switch the kernel to the `venv`, so that jupyter can use your virtual environment. This [link](https://doc.cocalc.com/howto/jupyter-kernel-selection.html) might be useful. 
 
 # Running jupyter on the compute nodes in the campus cluster
 Some of the jupyter notebook might be computationally intensive. In this case, you might want to create an interactive job on the compute node. 
