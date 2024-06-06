@@ -20,6 +20,7 @@ module load python/3.9.16
 export PYTHONPATH="PATH/TO/YOUR/VIRTUAL ENVIRONMENT/lib/python3.9/site-packages/":$PYTHONPATH
 time find ./scratch/ -type f -exec touch {} + & # prevent the campus cluster from removing your files in the scratch folders by touching them
 ```
+Note, you should change your `PATH/TO/YOUR/VIRTUAL ENVIRONMENT/` to the actual path. You might consider using `realpath venv` to extract the path. 
 
 # Setting up the Python environment 
 Once connected to the campus cluster, you may consider typing `module load python/3.9.16` to use the newest Python version in the cluster. 
