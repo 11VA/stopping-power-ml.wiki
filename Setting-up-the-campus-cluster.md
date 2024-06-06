@@ -17,6 +17,7 @@ In your `~/.bashrc`, consider appending the following at the end:
 export PATH=$PATH:"$HOME/.local/bin"
 module load vim/8.1
 module load python/3.9.16
+export PYTHONPATH="PATH/TO/YOUR/VIRTUAL ENVIRONMENT/lib/python3.9/site-packages/":$PYTHONPATH
 time find ./scratch/ -type f -exec touch {} + & # prevent the campus cluster from removing your files in the scratch folders by touching them
 ```
 
