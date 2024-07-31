@@ -6,4 +6,4 @@ To transfer your data out, you can do:
 2. In the Collections, find the Campus Cluster endpoint collection, “Illinois Research Storage”. Log in with your identity.
 3. Select the folders that you need to back up, and click `Trasnfer or sync to`
 4. Find the endpoint for the drives, either `Illinois Research Storage - Box` or `Illinois Research Storage - Google Drive`. Select the folders that you want to store your data.
-5. Click `start`
+5. Click `start`, and you will be notified when the transfer starts.
